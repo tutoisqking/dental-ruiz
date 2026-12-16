@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palacios &amp; Ruiz Especialidades Dentales | Periodoncia, Implantología y Rehabilitación Oral en Chihuahua</title>
+  <meta name="description" content="Clínica de especialidades dentales en Chihuahua. Valoración conjunta en periodoncia, implantología y rehabilitación oral. 5.0 estrellas en Google (214 reseñas)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slateClinic: '#131D24',
+            slateDeep: '#0D151B',
+            alabaster: '#F8F6F2',
+            travertine: '#EFECE6',
+            bronze: '#8C6D46',
+            bronzeDark: '#725634',
+            whatsapp: '#25D366',
+            whatsappDark: '#1DA851'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F8F6F2;
+      color: #131D24;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .font-display {
+      hyphens: none;
+      -webkit-hyphens: none;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+    .view-section {
+      display: none;
+      animation: fadeSlide 0.25s ease-out;
+    }
+    .view-section.active {
+      display: block;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .nav-btn.active {
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+    .filter-pill.active {
+      background-color: #131D24;
+      color: #FFFFFF;
+      border-color: #131D24;
+    }
+    .faq-content {
+      display: none;
+    }
+    .faq-item.open .faq-content {
+      display: block;
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bronze/20 selection:text-slateClinic">
+
+  <!-- Toast notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-24 right-5 z-50 hidden max-w-sm rounded-xl bg-slateClinic px-4 py-3 text-sm font-medium text-white shadow-xl border border-white/10">
+    <span id="toast-text">Mensaje copiado</span>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="bg-slateDeep text-white/80 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="inline-block w-2 h-2 rounded-full bg-whatsapp"></span>
+          Chihuahua, Chih. · Univ. de Stanford 3800
+        </span>
+        <span class="hidden sm:inline text-white/30">|</span>
+        <span class="hidden sm:inline">Lun–Vie 10:00–18:00 · Sáb 10:00–16:00</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+526141242468" class="hover:text-white transition-colors font-medium">Tel. 614 124 2468</a>
+        <a href="https://www.instagram.com/dra.aketzalli.ruiz/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-slateClinic/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand -->
+        <button type="button" data-nav="inicio" class="flex items-center gap-3 text-left group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-bronze/20 border border-bronze/40 flex items-center justify-center text-white font-serif font-semibold text-base tracking-tight group-hover:bg-bronze/30 transition-colors">
+            P&amp;R
+          </div>
+          <div class="leading-tight">
+            <span class="block text-white font-serif font-semibold text-base sm:text-lg tracking-tight">Palacios &amp; Ruiz</span>
+            <span class="block text-[11px] uppercase tracking-[0.14em] text-white/65">Especialidades Dentales</span>
+          </div>
+        </button>
+
+        <!-- Desktop Nav -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-1">
+          <button type="button" data-nav="inicio" class="nav-btn active px-3.5 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 transition-colors">Inicio</button>
+          <button type="button" data-nav="valoracion" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 transition-colors">Valoración Conjunta</button>
+          <button type="button" data-nav="especialidades" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 transition-colors">Especialidades</button>
+          <button type="button" data-nav="foraneos" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 transition-colors">Pacientes Foráneos</button>
+          <button type="button" data-nav="ubicacion" class="nav-btn px-3.5 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 transition-colors">Ubicación y Cita</button>
+        </nav>
+
+        <!-- Desktop Actions -->
+        <div class="hidden md:flex items-center gap-2.5">
+          <button type="button" data-nav="ubicacion" class="px-4 py-2.5 rounded-full bg-bronze hover:bg-bronzeDark text-white text-sm font-medium transition-colors shadow-sm">
+            Agendar valoración
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-white/85 hover:text-white hover:bg-white/10 transition-colors">
+          <svg id="icon-menu-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slateDeep border-t border-white/10">
+      <div class="px-4 py-4 space-y-1.5">
+        <button type="button" data-nav="inicio" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10">Inicio</button>
+        <button type="button" data-nav="valoracion" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10">Valoración Conjunta</button>
+        <button type="button" data-nav="especialidades" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10">Especialidades</button>
+        <button type="button" data-nav="foraneos" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10">Pacientes Foráneos (Texas y CDMX)</button>
+        <button type="button" data-nav="ubicacion" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/90 hover:bg-white/10">Ubicación y Cita</button>
+        <button type="button" data-nav="privacidad" class="mobile-nav-btn w-full text-left px-3.5 py-2.5 rounded-lg text-sm font-medium text-white/70 hover:bg-white/10">Aviso de Privacidad</button>
+        <div class="pt-3 mt-2 border-t border-white/10 grid grid-cols-1 gap-2">
+          <a href="https://wa.me/526141242468?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20conjunta%20en%20Palacios%20%26%20Ruiz%20Especialidades%20Dentales." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep font-semibold text-sm transition-colors">
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================= -->
+    <!-- VIEW 1: INICIO                                            -->
+    <!-- ========================================================= -->
+    <section id="view-inicio" class="view-section active">
+      <!-- Hero -->
+      <div class="bg-slateClinic text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-white">
+                  <span class="text-amber-400">★★★★★</span> 5.0 en Google · 214 reseñas
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-bronze/20 border border-bronze/40 text-xs font-medium text-amber-100">
+                  Valoración Conjunta
+                </span>
+              </div>
+
+              <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-semibold leading-[1.12] tracking-tight text-white">
+                Periodoncia, implantología y rehabilitación oral en un solo diagnóstico
+              </h1>
+
+              <p class="text-base sm:text-lg text-white/75 leading-relaxed max-w-xl">
+                En <strong class="text-white font-medium">Palacios &amp; Ruiz Especialidades Dentales</strong> tu primera valoración es realizada conjuntamente por un especialista en Periodoncia e Implantología y un especialista en Rehabilitación Oral, integrando salud de encías, hueso, función y estética desde el primer día.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="https://wa.me/526141242468?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20conjunta%20en%20Palacios%20%26%20Ruiz%20Especialidades%20Dentales." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep font-semibold text-sm transition-colors shadow-lg">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.506 2 2.01 6.495 2.01 12.02c0 1.766.462 3.49 1.339 5.008L2 22l5.107-1.339a9.975 9.975 0 0 0 4.924 1.298h.004c5.524 0 10.02-4.496 10.02-10.02C22.055 6.495 17.556 2 12.031 2zm5.84 14.23c-.246.692-1.434 1.32-1.988 1.404-.51.077-1.17.109-1.886-.119-.435-.138-.996-.323-1.713-.633-3.014-1.302-4.982-4.342-5.133-4.544-.151-.202-1.225-1.63-1.225-3.11 0-1.48.774-2.207 1.049-2.507.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.515.25.6.85 2.075.925 2.225.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.525-.15.15-.306.313-.132.613.175.3.776 1.281 1.667 2.075 1.147 1.022 2.114 1.339 2.414 1.489.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.75.825 2.05.975.3.15.5.225.575.35.075.125.075.725-.171 1.417z"/></svg>
+                  Agendar por WhatsApp
+                </a>
+                <button type="button" data-nav="valoracion" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium text-sm transition-colors">
+                  Conocer valoración conjunta →
+                </button>
+              </div>
+
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15">
+                <div>
+                  <p class="font-serif text-2xl sm:text-3xl font-semibold text-white">5.0 ★</p>
+                  <p class="text-xs text-white/65 mt-0.5">214 reseñas Google</p>
+                </div>
+                <div>
+                  <p class="font-serif text-2xl sm:text-3xl font-semibold text-white">2 en 1</p>
+                  <p class="text-xs text-white/65 mt-0.5">Especialistas por cita</p>
+                </div>
+                <div>
+                  <p class="font-serif text-2xl sm:text-3xl font-semibold text-white">Lun–Sáb</p>
+                  <p class="text-xs text-white/65 mt-0.5">Atención bajo cita</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-slateDeep">
+                <img src="images/consultorio-principal.webp" alt="Consultorio de especialidades dentales Palacios & Ruiz en Chihuahua" class="w-full h-auto object-cover" />
+                <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-slateDeep/90 backdrop-blur-md rounded-xl p-3.5 sm:p-4 border border-white/10 flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-amber-200/90 font-medium">Chihuahua, Chih.</p>
+                    <p class="text-sm text-white font-medium">Estacionamiento gratuito y acceso universal</p>
+                  </div>
+                  <button type="button" data-nav="ubicacion" class="text-xs font-semibold text-white bg-white/15 hover:bg-white/25 px-3 py-1.5 rounded-lg transition-colors">
+                    Ver ubicación
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Differentiator Banner: Valoración Conjunta -->
+      <div class="bg-alabaster py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl overflow-hidden shadow-lg border border-slateClinic/10 bg-white">
+                <img src="images/sala-valoracion.webp" alt="Sala de diagnóstico y valoración conjunta" class="w-full h-auto object-cover" />
+              </div>
+            </div>
+            <div class="lg:col-span-7 space-y-5">
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Nuestro enfoque clínico</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateClinic leading-tight">
+                ¿Por qué dos especialistas evalúan tu caso desde la primera cita?
+              </h2>
+              <p class="text-slateClinic/75 leading-relaxed">
+                Un implante o una rehabilitación estética no dependen de una sola disciplina. En Palacios &amp; Ruiz evaluamos en conjunto la base biológica (encía y hueso) junto con la función masticatoria y el diseño protésico final, evitando planes fragmentados y sorpresas a mitad del tratamiento.
+              </p>
+              <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                <div class="bg-white rounded-xl p-5 border border-slateClinic/10 shadow-sm">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Periodoncia e Implantología</p>
+                  <h3 class="font-serif text-lg font-semibold text-slateClinic mt-1">Dra. Aketzalli Ariadna Ruiz Meza</h3>
+                  <p class="text-sm text-slateClinic/70 mt-2">Salud de encías y hueso, regeneración ósea y cirugía de implantes dentales con planeación precisa.</p>
+                  <p class="text-[11px] text-slateClinic/50 mt-3 pt-2 border-t border-slateClinic/10">Aviso COFEPRIS: 2508012002A00256</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slateClinic/10 shadow-sm">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Rehabilitación Oral</p>
+                  <h3 class="font-serif text-lg font-semibold text-slateClinic mt-1">Dr. Ariel Palacios Ramos</h3>
+                  <p class="text-sm text-slateClinic/70 mt-2">Rehabilitaciones estéticas y funcionales, prótesis dentales, carillas y resultado protésico sobre implantes.</p>
+                  <p class="text-[11px] text-slateClinic/50 mt-3 pt-2 border-t border-slateClinic/10">Aviso COFEPRIS: 2508012002A00255</p>
+                </div>
+              </div>
+              <div class="pt-2">
+                <button type="button" data-nav="valoracion" class="inline-flex items-center gap-2 text-sm font-semibold text-slateClinic hover:text-bronze transition-colors">
+                  Ver cómo funciona la valoración paso a paso →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specialties Preview -->
+      <div class="bg-travertine py-16 sm:py-20 border-y border-slateClinic/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Especialidades dentales</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateClinic mt-2">Tratamientos integrales de alta especialidad</h2>
+            </div>
+            <button type="button" data-nav="especialidades" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-slateClinic hover:bg-slateDeep text-white text-sm font-medium transition-colors self-start md:self-auto">
+              Explorar todas las especialidades
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <article class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-travertine flex items-center justify-center text-bronze font-serif font-bold text-lg mb-4">01</div>
+                <h3 class="font-serif text-xl font-semibold text-slateClinic">Implantes y regeneración</h3>
+                <p class="text-sm text-slateClinic/70 mt-2 leading-relaxed">
+                  Colocación de implantes dentales, regeneración ósea y de encía para recuperar piezas perdidas con estabilidad a largo plazo.
+                </p>
+              </div>
+              <button type="button" data-nav="especialidades" data-filter="periodoncia" class="mt-5 text-sm font-semibold text-bronze hover:text-slateClinic text-left transition-colors">
+                Ver detalles →
+              </button>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-travertine flex items-center justify-center text-bronze font-serif font-bold text-lg mb-4">02</div>
+                <h3 class="font-serif text-xl font-semibold text-slateClinic">Rehabilitación y estética</h3>
+                <p class="text-sm text-slateClinic/70 mt-2 leading-relaxed">
+                  Rehabilitaciones estéticas y funcionales, diseño de sonrisa, carillas, coronas y prótesis dentales con acabado natural.
+                </p>
+              </div>
+              <button type="button" data-nav="especialidades" data-filter="rehabilitacion" class="mt-5 text-sm font-semibold text-bronze hover:text-slateClinic text-left transition-colors">
+                Ver detalles →
+              </button>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-11 h-11 rounded-xl bg-travertine flex items-center justify-center text-bronze font-serif font-bold text-lg mb-4">03</div>
+                <h3 class="font-serif text-xl font-semibold text-slateClinic">Periodoncia, ortodoncia y sedación</h3>
+                <p class="text-sm text-slateClinic/70 mt-2 leading-relaxed">
+                  Tratamiento periodontal especializado, ortodoncia, atención de urgencias y opciones de sedación dental para tu tranquilidad.
+                </p>
+              </div>
+              <button type="button" data-nav="especialidades" data-filter="ortodoncia" class="mt-5 text-sm font-semibold text-bronze hover:text-slateClinic text-left transition-colors">
+                Ver detalles →
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Patient Reviews (Grounded in Google Maps) -->
+      <div class="bg-alabaster py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Confianza verificada</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateClinic mt-2">
+              5.0 estrellas respaldadas por 214 pacientes en Google
+            </h2>
+            <p class="text-sm sm:text-base text-slateClinic/70 mt-3">
+              Pacientes de Chihuahua, Ciudad de México y Texas destacan nuestra explicación clara, calidad de materiales y seguimiento cercano.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="text-amber-500 text-sm tracking-wide mb-3">★★★★★</div>
+                <p class="text-sm text-slateClinic/80 leading-relaxed">
+                  "Voy desde la Ciudad de México a hacerme el tratamiento con los doctores, muy profesionales, me gustó como me quedaron mis implantes, despejaron todas mis dudas y están muy pendientes de mi evolución."
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slateClinic/10 flex items-center justify-between text-xs text-slateClinic/55">
+                <span class="font-medium text-slateClinic">Paciente de Implantología</span>
+                <span>Google Maps</span>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="text-amber-500 text-sm tracking-wide mb-3">★★★★★</div>
+                <p class="text-sm text-slateClinic/80 leading-relaxed">
+                  "Mi padre y yo nos atendemos aquí y siempre nos han explicado perfectamente todos los tratamientos, la calidad de todo lo que usan es increíble y la atención es muy linda."
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slateClinic/10 flex items-center justify-between text-xs text-slateClinic/55">
+                <span class="font-medium text-slateClinic">Paciente en Chihuahua</span>
+                <span>Google Maps</span>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="text-amber-500 text-sm tracking-wide mb-3">★★★★★</div>
+                <p class="text-sm text-slateClinic/80 leading-relaxed">
+                  "Excelente trabajo de los doctores. Se adaptaron a mi agenda limitada y fueron más allá con el plan de tratamiento viajando desde Texas."
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slateClinic/10 flex items-center justify-between text-xs text-slateClinic/55">
+                <span class="font-medium text-slateClinic">Paciente de Texas</span>
+                <span>Google Maps</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 text-center">
+            <a href="https://maps.google.com/maps?cid=1637548781563501757" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-slateClinic hover:text-bronze transition-colors">
+              Ver las 214 reseñas en Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="bg-travertine py-16 sm:py-20 border-t border-slateClinic/10">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-10">
+            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-bronze">Preguntas frecuentes</p>
+            <h2 class="font-serif text-3xl font-semibold text-slateClinic mt-2">Resuelve tus dudas antes de tu cita</h2>
+          </div>
+
+          <div class="space-y-3" id="faq-list">
+            <div class="faq-item open bg-white rounded-xl border border-slateClinic/10 overflow-hidden">
+              <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-slateClinic text-sm sm:text-base" aria-expanded="true">
+                <span>¿En qué consiste la valoración conjunta?</span>
+                <svg class="faq-chevron w-5 h-5 text-bronze shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="faq-content px-5 pb-4 text-sm text-slateClinic/75 leading-relaxed">
+                Tu caso es revisado simultáneamente por un especialista en Periodoncia e Implantología y un especialista en Rehabilitación Oral. Así recibes un plan integral que cuida encías, hueso, función y estética desde el inicio.
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slateClinic/10 overflow-hidden">
+              <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-slateClinic text-sm sm:text-base" aria-expanded="false">
+                <span>¿Atienden a pacientes que viajan de fuera de Chihuahua o desde Estados Unidos?</span>
+                <svg class="faq-chevron w-5 h-5 text-bronze shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="faq-content px-5 pb-4 text-sm text-slateClinic/75 leading-relaxed">
+                Sí. Recibimos con frecuencia pacientes de Texas y de otras ciudades de México. Coordinamos tu agenda por WhatsApp con anticipación para aprovechar al máximo tu visita en Chihuahua.
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slateClinic/10 overflow-hidden">
+              <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-slateClinic text-sm sm:text-base" aria-expanded="false">
+                <span>¿Necesito cita previa y qué formas de pago aceptan?</span>
+                <svg class="faq-chevron w-5 h-5 text-bronze shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="faq-content px-5 pb-4 text-sm text-slateClinic/75 leading-relaxed">
+                Sí, trabajamos con cita previa de lunes a viernes (10:00 a 18:00) y sábados (10:00 a 16:00) para dedicar el tiempo necesario a cada diagnóstico. Aceptamos tarjetas de crédito, débito y pagos móviles NFC.
+              </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-xl border border-slateClinic/10 overflow-hidden">
+              <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-medium text-slateClinic text-sm sm:text-base" aria-expanded="false">
+                <span>¿Cuentan con estacionamiento y acceso para personas con movilidad reducida?</span>
+                <svg class="faq-chevron w-5 h-5 text-bronze shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="faq-content px-5 pb-4 text-sm text-slateClinic/75 leading-relaxed">
+                Sí. Nuestras instalaciones en Univ. de Stanford 3800 cuentan con estacionamiento gratuito y accesibilidad completa para silla de ruedas en entrada, estacionamiento, sanitarios y áreas de espera.
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom CTA Box -->
+          <div class="mt-12 rounded-2xl bg-slateClinic text-white p-7 sm:p-9 text-center shadow-lg">
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold">Da el primer paso con un diagnóstico integral</h3>
+            <p class="text-sm sm:text-base text-white/75 mt-2 max-w-xl mx-auto">
+              Agenda tu valoración conjunta en menos de un minuto por WhatsApp o selecciona tu horario preferido en línea.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+              <button type="button" data-nav="ubicacion" class="px-6 py-3 rounded-full bg-white text-slateClinic hover:bg-travertine font-semibold text-sm transition-colors">
+                Preparar mi solicitud de cita
+              </button>
+              <a href="https://wa.me/526141242468?text=Hola%2C%20quisiera%20agendar%20mi%20valoraci%C3%B3n%20en%20Palacios%20%26%20Ruiz%20Especialidades%20Dentales." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep font-semibold text-sm transition-colors">
+                WhatsApp directo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2: VALORACIÓN CONJUNTA                               -->
+    <!-- ========================================================= -->
+    <section id="view-valoracion" class="view-section">
+      <div class="bg-slateClinic text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">Protocolo clínico Palacios &amp; Ruiz</p>
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold mt-3 max-w-3xl leading-tight">
+            Valoración conjunta: Periodoncia, Implantología y Rehabilitación Oral
+          </h1>
+          <p class="text-white/75 text-base sm:text-lg mt-4 max-w-2xl leading-relaxed">
+            Cada caso recibe un diagnóstico integral en equipo para asegurar que la salud de tus encías y hueso respalde un resultado estético y funcional duradero.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-alabaster py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+          <!-- 3 Steps -->
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider text-bronze">Paso 01</span>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mt-2">Evaluación biológica y estructural</h2>
+              <p class="text-sm text-slateClinic/75 mt-2 leading-relaxed">
+                Revisamos encías, soporte óseo y condición periodontal para confirmar si requieres tratamiento previo, regeneración ósea o estás listo para implantes.
+              </p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider text-bronze">Paso 02</span>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mt-2">Diseño funcional y estético</h2>
+              <p class="text-sm text-slateClinic/75 mt-2 leading-relaxed">
+                En la misma cita definimos mordida, armonía facial y el tipo de prótesis, corona o carilla ideal para lograr una sonrisa natural y cómoda.
+              </p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm">
+              <span class="inline-block text-xs font-semibold uppercase tracking-wider text-bronze">Paso 03</span>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mt-2">Plan claro y tiempos coordinados</h2>
+              <p class="text-sm text-slateClinic/75 mt-2 leading-relaxed">
+                Te explicamos cada etapa sin tecnicismos confusos, resolvemos tus dudas y organizamos tus sesiones — incluyendo agendas compactas si nos visitas de fuera.
+              </p>
+            </div>
+          </div>
+
+          <!-- Image + Team -->
+          <div class="grid lg:grid-cols-12 gap-8 items-center bg-white rounded-2xl p-6 sm:p-8 border border-slateClinic/10 shadow-sm">
+            <div class="lg:col-span-5">
+              <img src="images/implante-precision.webp" alt="Modelo anatómico de implante dental de alta precisión" class="w-full h-auto rounded-xl object-cover" />
+            </div>
+            <div class="lg:col-span-7 space-y-5">
+              <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-slateClinic">Especialistas acreditados en Chihuahua</h2>
+              <p class="text-sm sm:text-base text-slateClinic/75 leading-relaxed">
+                Trabajamos con transparencia clínica y avisos de publicidad registrados ante COFEPRIS para que tengas total certeza desde tu primera consulta.
+              </p>
+              <div class="space-y-3">
+                <div class="p-4 rounded-xl bg-alabaster border border-slateClinic/10">
+                  <p class="font-semibold text-slateClinic">Dra. Aketzalli Ariadna Ruiz Meza</p>
+                  <p class="text-xs text-slateClinic/70 mt-0.5">Especialista en Periodoncia e Implantología · Aviso de Publicidad COFEPRIS: <strong>2508012002A00256</strong></p>
+                </div>
+                <div class="p-4 rounded-xl bg-alabaster border border-slateClinic/10">
+                  <p class="font-semibold text-slateClinic">Dr. Ariel Palacios Ramos</p>
+                  <p class="text-xs text-slateClinic/70 mt-0.5">Especialista en Rehabilitación Oral · Aviso de Publicidad COFEPRIS: <strong>2508012002A00255</strong></p>
+                </div>
+              </div>
+              <div class="pt-2 flex flex-wrap gap-3">
+                <button type="button" data-nav="ubicacion" class="px-5 py-2.5 rounded-full bg-slateClinic hover:bg-slateDeep text-white text-sm font-medium transition-colors">
+                  Agendar valoración conjunta
+                </button>
+                <a href="https://www.instagram.com/dra.aketzalli.ruiz/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-slateClinic/20 hover:border-slateClinic text-slateClinic text-sm font-medium transition-colors">
+                  Ver Instagram clínico
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: ESPECIALIDADES                                    -->
+    <!-- ========================================================= -->
+    <section id="view-especialidades" class="view-section">
+      <div class="bg-slateClinic text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">Catálogo clínico</p>
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold mt-3">Especialidades y tratamientos</h1>
+          <p class="text-white/75 text-base sm:text-lg mt-3 max-w-2xl">
+            Filtra por área clínica para conocer cómo abordamos cada procedimiento y solicita tu valoración por WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-alabaster py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Interactive Filter Pills -->
+          <div class="flex flex-wrap gap-2 mb-8" role="group" aria-label="Filtrar especialidades">
+            <button type="button" data-cat="todas" class="filter-pill active px-4 py-2 rounded-full text-sm font-medium border border-slateClinic/20 bg-white text-slateClinic transition-colors">Todas (7)</button>
+            <button type="button" data-cat="periodoncia" class="filter-pill px-4 py-2 rounded-full text-sm font-medium border border-slateClinic/20 bg-white text-slateClinic transition-colors">Implantología y Periodoncia</button>
+            <button type="button" data-cat="rehabilitacion" class="filter-pill px-4 py-2 rounded-full text-sm font-medium border border-slateClinic/20 bg-white text-slateClinic transition-colors">Rehabilitación y Estética</button>
+            <button type="button" data-cat="ortodoncia" class="filter-pill px-4 py-2 rounded-full text-sm font-medium border border-slateClinic/20 bg-white text-slateClinic transition-colors">Ortodoncia y Sedación</button>
+          </div>
+
+          <div id="specialties-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Rendered by JS from verified dataset -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 4: PACIENTES FORÁNEOS (TEXAS Y CDMX)                 -->
+    <!-- ========================================================= -->
+    <section id="view-foraneos" class="view-section">
+      <div class="bg-slateClinic text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">Atención coordinada</p>
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold mt-3 max-w-3xl leading-tight">
+            ¿Nos visitas desde Texas u otra ciudad de México?
+          </h1>
+          <p class="text-white/75 text-base sm:text-lg mt-4 max-w-2xl leading-relaxed">
+            Nuestros pacientes viajan desde Ciudad de México y Texas por la precisión de nuestros tratamientos y la facilidad para coordinar múltiples procedimientos según su disponibilidad de viaje.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-alabaster py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slateClinic/10 shadow-sm space-y-5">
+              <h2 class="font-serif text-2xl font-semibold text-slateClinic">Cómo planeamos tu visita a Chihuahua</h2>
+              <ol class="space-y-4 text-sm sm:text-base text-slateClinic/80">
+                <li class="flex gap-3.5">
+                  <span class="w-7 h-7 rounded-full bg-slateClinic text-white text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                  <div>
+                    <strong class="text-slateClinic">Contacto previo por WhatsApp:</strong> nos indicas tus fechas estimadas en Chihuahua y el motivo principal de consulta (implantes, rehabilitación, carillas o periodoncia).
+                  </div>
+                </li>
+                <li class="flex gap-3.5">
+                  <span class="w-7 h-7 rounded-full bg-slateClinic text-white text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                  <div>
+                    <strong class="text-slateClinic">Agenda optimizada por ambos especialistas:</strong> reservamos tu valoración conjunta para que no pierdas días esperando interconsultas separadas.
+                  </div>
+                </li>
+                <li class="flex gap-3.5">
+                  <span class="w-7 h-7 rounded-full bg-slateClinic text-white text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                  <div>
+                    <strong class="text-slateClinic">Seguimiento continuo:</strong> mantenemos comunicación directa sobre tu evolución post-operatoria y futuras revisiones.
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="bg-travertine rounded-2xl p-6 border border-slateClinic/10">
+              <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Facilidades en clínica</p>
+              <div class="grid sm:grid-cols-2 gap-3 mt-3 text-sm text-slateClinic/80">
+                <div class="flex items-center gap-2">✓ Estacionamiento gratuito en sitio</div>
+                <div class="flex items-center gap-2">✓ Pagos con crédito, débito y NFC</div>
+                <div class="flex items-center gap-2">✓ Opciones de sedación dental</div>
+                <div class="flex items-center gap-2">✓ Atención sábados hasta las 16:00</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-slateClinic text-white rounded-2xl p-6 sm:p-8 shadow-lg space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-amber-200">Out-of-town patients welcome</span>
+            <h3 class="font-serif text-2xl font-semibold">Coordina tus fechas antes de viajar</h3>
+            <p class="text-sm text-white/75 leading-relaxed">
+              Escríbenos directamente a nuestro WhatsApp oficial indicando qué días estarás en Chihuahua para proponerte el mejor bloque de valoración.
+            </p>
+            <div class="space-y-2.5 pt-2">
+              <a href="https://wa.me/526141242468?text=Hola%2C%20viajo%20de%20fuera%20de%20Chihuahua%20y%20me%20gustar%C3%ADa%20coordinar%20una%20valoraci%C3%B3n%20en%20Palacios%20%26%20Ruiz%20Especialidades%20Dentales." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep font-semibold text-sm transition-colors">
+                Coordinar viaje por WhatsApp
+              </a>
+              <button type="button" data-nav="ubicacion" class="w-full inline-flex items-center justify-center px-5 py-3 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-medium text-sm transition-colors">
+                Usar formulario de agenda
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 5: UBICACIÓN Y CITA                                  -->
+    <!-- ========================================================= -->
+    <section id="view-ubicacion" class="view-section">
+      <div class="bg-slateClinic text-white py-14 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">Contacto directo</p>
+          <h1 class="font-serif text-3xl sm:text-5xl font-semibold mt-3">Agenda tu valoración y encuéntranos</h1>
+          <p class="text-white/75 text-base mt-3 max-w-2xl">
+            Completa tus datos para generar tu solicitud prellenada y enviarla en un toque al WhatsApp oficial de la clínica.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-alabaster py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8">
+          <!-- Interactive Appointment Builder -->
+          <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slateClinic/10 shadow-sm">
+            <h2 class="font-serif text-2xl font-semibold text-slateClinic">Preparar solicitud de cita</h2>
+            <p class="text-sm text-slateClinic/65 mt-1">Atención exclusivamente bajo cita previa.</p>
+
+            <form id="booking-form" class="mt-6 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bk-name" class="block text-xs font-semibold uppercase tracking-wider text-slateClinic/70 mb-1.5">Tu nombre completo</label>
+                  <input id="bk-name" type="text" required placeholder="Ej. Mariana López" class="w-full rounded-xl border border-slateClinic/20 bg-alabaster/50 px-3.5 py-2.5 text-sm text-slateClinic focus:outline-none focus:ring-2 focus:ring-bronze/40 focus:border-bronze" />
+                </div>
+                <div>
+                  <label for="bk-origin" class="block text-xs font-semibold uppercase tracking-wider text-slateClinic/70 mb-1.5">¿De dónde nos visitas?</label>
+                  <select id="bk-origin" class="w-full rounded-xl border border-slateClinic/20 bg-alabaster/50 px-3.5 py-2.5 text-sm text-slateClinic focus:outline-none focus:ring-2 focus:ring-bronze/40 focus:border-bronze">
+                    <option value="Chihuahua capital">Chihuahua capital</option>
+                    <option value="Otra ciudad de México">Otra ciudad de México</option>
+                    <option value="Texas / Estados Unidos">Texas / Estados Unidos</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bk-specialty" class="block text-xs font-semibold uppercase tracking-wider text-slateClinic/70 mb-1.5">Motivo de valoración</label>
+                  <select id="bk-specialty" class="w-full rounded-xl border border-slateClinic/20 bg-alabaster/50 px-3.5 py-2.5 text-sm text-slateClinic focus:outline-none focus:ring-2 focus:ring-bronze/40 focus:border-bronze">
+                    <option value="Valoración conjunta (Periodoncia + Rehabilitación)">Valoración conjunta</option>
+                    <option value="Implantes dentales">Implantes dentales</option>
+                    <option value="Regeneración ósea o de encía">Regeneración ósea o de encía</option>
+                    <option value="Tratamiento periodontal">Tratamiento periodontal</option>
+                    <option value="Rehabilitación estética / Diseño de sonrisa">Rehabilitación estética / Diseño de sonrisa</option>
+                    <option value="Prótesis dentales">Prótesis dentales</option>
+                    <option value="Ortodoncia">Ortodoncia</option>
+                    <option value="Urgencia dental">Urgencia dental</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="bk-schedule" class="block text-xs font-semibold uppercase tracking-wider text-slateClinic/70 mb-1.5">Horario preferido</label>
+                  <select id="bk-schedule" class="w-full rounded-xl border border-slateClinic/20 bg-alabaster/50 px-3.5 py-2.5 text-sm text-slateClinic focus:outline-none focus:ring-2 focus:ring-bronze/40 focus:border-bronze">
+                    <option value="Lunes a Viernes · Mañana (10:00–14:00)">Lun–Vie · Mañana (10:00–14:00)</option>
+                    <option value="Lunes a Viernes · Tarde (14:00–18:00)">Lun–Vie · Tarde (14:00–18:00)</option>
+                    <option value="Sábado (10:00–16:00)">Sábado (10:00–16:00)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="bk-notes" class="block text-xs font-semibold uppercase tracking-wider text-slateClinic/70 mb-1.5">Comentarios o fechas de viaje (opcional)</label>
+                <textarea id="bk-notes" rows="2" placeholder="Ej. Me interesa valorar un implante o estaré en Chihuahua del 20 al 24..." class="w-full rounded-xl border border-slateClinic/20 bg-alabaster/50 px-3.5 py-2.5 text-sm text-slateClinic focus:outline-none focus:ring-2 focus:ring-bronze/40 focus:border-bronze"></textarea>
+              </div>
+
+              <!-- Live Preview Box -->
+              <div class="rounded-xl bg-travertine p-4 border border-slateClinic/10">
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-bronze mb-1.5">Vista previa de tu mensaje de WhatsApp</p>
+                <p id="bk-preview" class="text-xs sm:text-sm text-slateClinic/85 leading-relaxed whitespace-pre-line"></p>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-1">
+                <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep font-semibold text-sm transition-colors shadow-sm">
+                  Enviar por WhatsApp (+52 614 124 2468)
+                </button>
+                <button id="copy-msg-btn" type="button" class="inline-flex items-center justify-center px-5 py-3 rounded-full border border-slateClinic/20 hover:border-slateClinic text-slateClinic font-medium text-sm transition-colors">
+                  Copiar mensaje
+                </button>
+              </div>
+              <p class="text-xs text-slateClinic/55">
+                Al enviar tu solicitud aceptas nuestro <button type="button" data-nav="privacidad" class="underline hover:text-slateClinic">Aviso de Privacidad</button>.
+              </p>
+            </form>
+          </div>
+
+          <!-- Clinic Information Card -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm space-y-5">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Dirección</p>
+                <p class="text-base font-medium text-slateClinic mt-1">
+                  Universidad de Oxford, Univ. de Stanford 3800, C.P. 31123, Chihuahua, Chih.
+                </p>
+                <a href="https://maps.google.com/maps?cid=1637548781563501757" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-bronze hover:text-slateClinic transition-colors">
+                  Abrir ruta en Google Maps →
+                </a>
+              </div>
+
+              <div class="pt-4 border-t border-slateClinic/10">
+                <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Horarios de atención</p>
+                <dl class="mt-2 space-y-1.5 text-sm">
+                  <div class="flex justify-between">
+                    <dt class="text-slateClinic/70">Lunes a Viernes</dt>
+                    <dd class="font-medium text-slateClinic">10:00 – 18:00</dd>
+                  </div>
+                  <div class="flex justify-between">
+                    <dt class="text-slateClinic/70">Sábado</dt>
+                    <dd class="font-medium text-slateClinic">10:00 – 16:00</dd>
+                  </div>
+                  <div class="flex justify-between">
+                    <dt class="text-slateClinic/70">Domingo</dt>
+                    <dd class="font-medium text-slateClinic/50">Cerrado</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="pt-4 border-t border-slateClinic/10">
+                <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Teléfono y WhatsApp</p>
+                <a href="tel:+526141242468" class="block text-lg font-semibold text-slateClinic mt-1 hover:text-bronze transition-colors">+52 614 124 2468</a>
+              </div>
+
+              <div class="pt-4 border-t border-slateClinic/10">
+                <p class="text-xs font-semibold uppercase tracking-wider text-bronze">Comodidades y pagos</p>
+                <ul class="mt-2 space-y-1.5 text-sm text-slateClinic/75">
+                  <li>• Estacionamiento gratuito y en sitio</li>
+                  <li>• Acceso completo para silla de ruedas</li>
+                  <li>• Tarjetas de crédito, débito y pagos NFC</li>
+                  <li>• Espacio inclusivo y seguro</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 6: AVISO DE PRIVACIDAD (LFPDPPP)                     -->
+    <!-- ========================================================= -->
+    <section id="view-privacidad" class="view-section">
+      <div class="bg-slateClinic text-white py-12 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">Cumplimiento legal</p>
+          <h1 class="font-serif text-3xl sm:text-4xl font-semibold mt-2">Aviso de Privacidad Integral</h1>
+        </div>
+      </div>
+
+      <div class="bg-alabaster py-12 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-white rounded-2xl p-6 sm:p-10 border border-slateClinic/10 shadow-sm space-y-6 text-sm sm:text-base text-slateClinic/80 leading-relaxed">
+            <div>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mb-2">1. Responsable del tratamiento y domicilio</h2>
+              <p>
+                En cumplimiento con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), <strong>Palacios &amp; Ruiz Especialidades Dentales</strong>, con domicilio en Universidad de Oxford, Univ. de Stanford 3800, C.P. 31123, Chihuahua, Chih., informa que los datos personales que proporciones voluntariamente al agendar tu cita por WhatsApp, teléfono o formulario web (nombre, teléfono, ciudad de procedencia y motivo de consulta) serán utilizados exclusivamente para coordinar tu valoración odontológica, dar seguimiento clínico y confirmar horarios de atención.
+              </p>
+            </div>
+            <div>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mb-2">2. Confidencialidad y transferencia de datos</h2>
+              <p>
+                No vendemos, compartimos ni transferimos tus datos personales a terceros con fines publicitarios o comerciales ajenos a tu atención odontológica.
+              </p>
+            </div>
+            <div>
+              <h2 class="font-serif text-xl font-semibold text-slateClinic mb-2">3. Ejercicio de Derechos ARCO</h2>
+              <p>
+                Para acceder, rectificar, cancelar u oponerte al tratamiento de tus datos personales (Derechos ARCO), puedes comunicarte directamente al teléfono <strong>+52 614 124 2468</strong> o acudir al domicilio señalado en horario de atención.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slateClinic/10 text-xs text-slateClinic/60">
+              Avisos de Publicidad COFEPRIS: Dra. Aketzalli Ariadna Ruiz Meza (2508012002A00256) · Dr. Ariel Palacios Ramos (2508012002A00255).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slateDeep text-white/75 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-12 gap-8">
+        <div class="md:col-span-4 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-bronze/25 border border-bronze/40 flex items-center justify-center text-white font-serif font-semibold text-sm">P&amp;R</div>
+            <span class="font-serif text-lg font-semibold text-white">Palacios &amp; Ruiz</span>
+          </div>
+          <p class="text-sm leading-relaxed text-white/65">
+            Clínica de especialidades dentales en Chihuahua enfocada en periodoncia, implantología y rehabilitación oral con valoración conjunta.
+          </p>
+          <p class="text-xs text-amber-200/90">★★★★★ 5.0 en Google Maps (214 reseñas)</p>
+        </div>
+
+        <div class="md:col-span-2 space-y-2 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-white mb-2.5">Navegación</p>
+          <button type="button" data-nav="inicio" class="block hover:text-white transition-colors">Inicio</button>
+          <button type="button" data-nav="valoracion" class="block hover:text-white transition-colors">Valoración Conjunta</button>
+          <button type="button" data-nav="especialidades" class="block hover:text-white transition-colors">Especialidades</button>
+          <button type="button" data-nav="foraneos" class="block hover:text-white transition-colors">Pacientes Foráneos</button>
+          <button type="button" data-nav="ubicacion" class="block hover:text-white transition-colors">Ubicación y Cita</button>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-white mb-2.5">Contacto</p>
+          <p class="text-white/70">Universidad de Oxford, Univ. de Stanford 3800, 31123 Chihuahua, Chih.</p>
+          <a href="tel:+526141242468" class="block text-white hover:text-amber-200 transition-colors font-medium">+52 614 124 2468</a>
+          <a href="https://maps.google.com/maps?cid=1637548781563501757" target="_blank" rel="noopener noreferrer" class="block hover:text-white transition-colors underline">Ver en Google Maps</a>
+          <a href="https://www.instagram.com/dra.aketzalli.ruiz/" target="_blank" rel="noopener noreferrer" class="block hover:text-white transition-colors underline">Instagram @dra.aketzalli.ruiz</a>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-xs text-white/65">
+          <p class="text-xs font-semibold uppercase tracking-wider text-white mb-2.5">Cumplimiento sanitario</p>
+          <p>Aviso de Publicidad COFEPRIS:<br /><strong class="text-white/90">Dra. Aketzalli Ariadna Ruiz Meza</strong><br />2508012002A00256</p>
+          <p class="pt-1">Aviso de Publicidad COFEPRIS:<br /><strong class="text-white/90">Dr. Ariel Palacios Ramos</strong><br />2508012002A00255</p>
+          <button type="button" data-nav="privacidad" class="inline-block pt-2 text-amber-200 hover:text-white underline">Aviso de Privacidad (LFPDPPP)</button>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/50">
+        <p>© 2026 Palacios &amp; Ruiz Especialidades Dentales · Chihuahua, México.</p>
+        <p>Demo de propuesta web · Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/526141242468?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Palacios%20%26%20Ruiz%20Especialidades%20Dentales." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a Palacios y Ruiz" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-whatsapp hover:bg-whatsappDark text-slateDeep shadow-xl flex items-center justify-center transition-transform hover:scale-105">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2C6.506 2 2.01 6.495 2.01 12.02c0 1.766.462 3.49 1.339 5.008L2 22l5.107-1.339a9.975 9.975 0 0 0 4.924 1.298h.004c5.524 0 10.02-4.496 10.02-10.02C22.055 6.495 17.556 2 12.031 2zm5.84 14.23c-.246.692-1.434 1.32-1.988 1.404-.51.077-1.17.109-1.886-.119-.435-.138-.996-.323-1.713-.633-3.014-1.302-4.982-4.342-5.133-4.544-.151-.202-1.225-1.63-1.225-3.11 0-1.48.774-2.207 1.049-2.507.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.515.25.6.85 2.075.925 2.225.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.525-.15.15-.306.313-.132.613.175.3.776 1.281 1.667 2.075 1.147 1.022 2.114 1.339 2.414 1.489.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.75.825 2.05.975.3.15.5.225.575.35.075.125.075.725-.171 1.417z"/></svg>
+  </a>
+
+  <script>
+    (function () {
+      const SPECIALTIES = [
+        {
+          id: 'implantes',
+          category: 'periodoncia',
+          tag: 'Periodoncia e Implantología',
+          title: 'Implantes dentales',
+          desc: 'Reposición fija de una o varias piezas dentales planeada desde el inicio con enfoque quirúrgico y protésico.'
+        },
+        {
+          id: 'regeneracion',
+          category: 'periodoncia',
+          tag: 'Periodoncia e Implantología',
+          title: 'Regeneración ósea y de encía',
+          desc: 'Procedimientos especializados para recuperar volumen óseo y tejido gingival sano antes o durante tu rehabilitación.'
+        },
+        {
+          id: 'periodontal',
+          category: 'periodoncia',
+          tag: 'Periodoncia e Implantología',
+          title: 'Tratamiento periodontal',
+          desc: 'Diagnóstico y control de enfermedades de las encías para preservar tus dientes naturales y proteger tus implantes.'
+        },
+        {
+          id: 'rehabilitacion',
+          category: 'rehabilitacion',
+          tag: 'Rehabilitación Oral',
+          title: 'Rehabilitaciones estéticas y funcionales',
+          desc: 'Diseño de sonrisa, carillas y coronas pensadas para devolver armonía estética y estabilidad real al masticar.'
+        },
+        {
+          id: 'protesis',
+          category: 'rehabilitacion',
+          tag: 'Rehabilitación Oral',
+          title: 'Prótesis dentales',
+          desc: 'Prótesis fijas y sobre implantes diseñadas a la medida con materiales de alta calidad y acabado natural.'
+        },
+        {
+          id: 'ortodoncia',
+          category: 'ortodoncia',
+          tag: 'Ortodoncia',
+          title: 'Ortodoncia especializada',
+          desc: 'Alineación dental y corrección de mordida integrada al plan global de salud y estética bucal.'
+        },
+        {
+          id: 'sedacion',
+          category: 'ortodoncia',
+          tag: 'Comodidad clínica',
+          title: 'Sedación dental y urgencias',
+          desc: 'Opciones de sedación para pacientes con ansiedad dental y atención oportuna ante urgencias bajo cita.'
+        }
+      ];
+
+      const views = ['inicio', 'valoracion', 'especialidades', 'foraneos', 'ubicacion', 'privacidad'];
+      let activeCategory = 'todas';
+      let toastTimer = null;
+
+      function showToast(text) {
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+        if (!toast || !toastText) return;
+        toastText.textContent = text;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+      }
+
+      function setView(viewName, filterCat) {
+        const target = views.includes(viewName) ? viewName : 'inicio';
+        views.forEach((v) => {
+          const el = document.getElementById('view-' + v);
+          if (el) el.classList.toggle('active', v === target);
+        });
+        document.querySelectorAll('.nav-btn').forEach((btn) => {
+          btn.classList.toggle('active', btn.getAttribute('data-nav') === target);
+        });
+        if (filterCat) {
+          activeCategory = filterCat;
+          renderSpecialties();
+        }
+        closeMobileMenu();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        try {
+          history.replaceState(null, '', '#' + target);
+        } catch (e) {}
+      }
+
+      function closeMobileMenu() {
+        const menu = document.getElementById('mobile-menu');
+        const btn = document.getElementById('mobile-menu-toggle');
+        const iconOpen = document.getElementById('icon-menu-open');
+        const iconClose = document.getElementById('icon-menu-close');
+        if (menu) menu.classList.add('hidden');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+        if (iconOpen) iconOpen.classList.remove('hidden');
+        if (iconClose) iconClose.classList.add('hidden');
+      }
+
+      function renderSpecialties() {
+        const grid = document.getElementById('specialties-grid');
+        if (!grid) return;
+        document.querySelectorAll('.filter-pill').forEach((pill) => {
+          pill.classList.toggle('active', pill.getAttribute('data-cat') === activeCategory);
+        });
+
+        const list = activeCategory === 'todas'
+          ? SPECIALTIES
+          : SPECIALTIES.filter((item) => item.category === activeCategory);
+
+        grid.innerHTML = list.map((item) => {
+          const waText = encodeURIComponent(
+            'Hola, me gustaría agendar una valoración para ' + item.title + ' en Palacios & Ruiz Especialidades Dentales.'
+          );
+          return `
+            <article class="bg-white rounded-2xl p-6 border border-slateClinic/10 shadow-sm flex flex-col justify-between">
+              <div>
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-bronze">${item.tag}</span>
+                <h3 class="font-serif text-xl font-semibold text-slateClinic mt-1.5">${item.title}</h3>
+                <p class="text-sm text-slateClinic/75 mt-2 leading-relaxed">${item.desc}</p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slateClinic/10 flex items-center justify-between gap-2">
+                <a href="https://wa.me/526141242468?text=${waText}" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-slateClinic hover:text-bronze transition-colors">
+                  Solicitar por WhatsApp →
+                </a>
+                <button type="button" data-select-specialty="${item.title}" class="text-xs font-medium text-slateClinic/60 hover:text-slateClinic">
+                  Usar en agenda
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-select-specialty]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const specName = btn.getAttribute('data-select-specialty');
+            const select = document.getElementById('bk-specialty');
+            if (select) {
+              for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value.toLowerCase().includes(specName.split(' ')[0].toLowerCase())) {
+                  select.selectedIndex = i;
+                  break;
+                }
+              }
+            }
+            updateBookingPreview();
+            setView('ubicacion');
+          });
+        });
+      }
+
+      function buildWhatsappMessage() {
+        const name = (document.getElementById('bk-name')?.value || '').trim() || '[Tu nombre]';
+        const origin = document.getElementById('bk-origin')?.value || 'Chihuahua capital';
+        const specialty = document.getElementById('bk-specialty')?.value || 'Valoración conjunta';
+        const schedule = document.getElementById('bk-schedule')?.value || 'Lunes a Viernes';
+        const notes = (document.getElementById('bk-notes')?.value || '').trim();
+
+        let msg = `Hola, soy ${name}. Me gustaría agendar una cita en Palacios & Ruiz Especialidades Dentales.\n`;
+        msg += `• Motivo: ${specialty}\n`;
+        msg += `• Procedencia: ${origin}\n`;
+        msg += `• Horario preferido: ${schedule}`;
+        if (notes) msg += `\n• Comentarios: ${notes}`;
+        return msg;
+      }
+
+      function updateBookingPreview() {
+        const preview = document.getElementById('bk-preview');
+        if (preview) preview.textContent = buildWhatsappMessage();
+      }
+
+      // Wire Navigation
+      document.querySelectorAll('[data-nav]').forEach((el) => {
+        el.addEventListener('click', () => {
+          setView(el.getAttribute('data-nav'), el.getAttribute('data-filter'));
+        });
+      });
+
+      // Wire Mobile Menu
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', () => {
+          const menu = document.getElementById('mobile-menu');
+          const isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !isHidden);
+          mobileToggle.setAttribute('aria-expanded', String(isHidden));
+          document.getElementById('icon-menu-open').classList.toggle('hidden', isHidden);
+          document.getElementById('icon-menu-close').classList.toggle('hidden', !isHidden);
+        });
+      }
+
+      // Wire Specialty Filters
+      document.querySelectorAll('.filter-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          activeCategory = pill.getAttribute('data-cat');
+          renderSpecialties();
+        });
+      });
+
+      // Wire FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          const isOpen = item.classList.contains('open');
+          item.classList.toggle('open', !isOpen);
+          trigger.setAttribute('aria-expanded', String(!isOpen));
+        });
+      });
+
+      // Wire Booking Form
+      ['bk-name', 'bk-origin', 'bk-specialty', 'bk-schedule', 'bk-notes'].forEach((id) => {
+        const field = document.getElementById(id);
+        if (field) {
+          field.addEventListener('input', updateBookingPreview);
+          field.addEventListener('change', updateBookingPreview);
+        }
+      });
+
+      const bookingForm = document.getElementById('booking-form');
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const msg = buildWhatsappMessage();
+          const url = 'https://wa.me/526141242468?text=' + encodeURIComponent(msg);
+          window.open(url, '_blank', 'noopener,noreferrer');
+          showToast('Abriendo WhatsApp con tu solicitud...');
+        });
+      }
+
+      const copyBtn = document.getElementById('copy-msg-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const msg = buildWhatsappMessage();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(msg).then(() => {
+              showToast('Mensaje copiado al portapapeles');
+            }).catch(() => {
+              fallbackCopy(msg);
+            });
+          } else {
+            fallbackCopy(msg);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Mensaje copiado al portapapeles');
+        } catch (err) {
+          showToast('No se pudo copiar automáticamente');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Initial render
+      renderSpecialties();
+      updateBookingPreview();
+      const initialHash = (window.location.hash || '').replace('#', '');
+      if (views.includes(initialHash)) {
+        setView(initialHash);
+      }
+    })();
+  </script>
+</body>
+</html>
